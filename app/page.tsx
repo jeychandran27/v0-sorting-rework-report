@@ -42,7 +42,7 @@ export default async function HomePage() {
         <div className="flex max-w-2xl flex-col items-center gap-8 text-center">
           <div className="flex flex-col gap-4">
             <h1 className="text-4xl font-bold tracking-tight text-balance sm:text-5xl">
-              Sorting / Rework Report System
+              Sorting / Rework Report System J
             </h1>
             <p className="text-lg leading-relaxed text-muted-foreground text-pretty">
               Digital QA/QC report management for SEIKO DENKI (M) SDN. BHD.
